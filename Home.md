@@ -96,3 +96,59 @@ class Profesor:
 
         objeto1 = Programador('Camilo', 3.5, 40)
         print(objeto1.sueldo)
+
+
+
+***
+
+
+    class Llanta:
+       Precio = 0.0
+       Color = ""
+       def init(self, precio, color):
+       self.Precio = precio
+       self.Color = color
+
+       class Color:
+           color = " "
+           precio = 0.0
+           def init(self, color, precio):
+           self.color = color
+           self.precio = precio
+
+       class Espesjos:
+            Tipo = " "
+            Precio = " "
+            Automaticos = False;
+            def init(self, tipo, precio, automaticos):
+            self.Tipo = tipo
+            self.Precio = precio
+            self.Automaticos = automaticos
+ 
+       class Carro:
+            Color = Color
+            llanta = Llanta
+            Espejos = Espesjos
+            PrecioBase = 0.0
+              def init(self, color, Llanta, Espejos):
+              self.color = color.color
+              self.llanta = Llanta;
+              self.Espejos = Espejos;
+
+           def calcularPrecio(self):
+              self.PrecioBase = self.color.precio + self.llanta.Precio + self.PrecioBase + self.Espejos.precio;
+
+           class Cliente:
+               Nombre = ""
+               Cédula = " "
+               Carro = Carro
+               def init(self, nombre, cedula, carro):
+               self.Nombre = nombre
+               self.Cédula = cedula
+               self.Carro = carro
+
+          e1 = Espesjos("R13", 324.5, True)
+          l1 = Llanta(200.4,"negras")
+          c1 = Color("Rojo Mate", 23.4)
+          C1 = Carro(c1, l1, e1)
+          Cliente1 = Cliente("Isaac Jimenes", "110535305", C1)
