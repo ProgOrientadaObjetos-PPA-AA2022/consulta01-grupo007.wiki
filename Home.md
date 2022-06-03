@@ -44,10 +44,10 @@ La clase tiene una función principal especial __init__() que construye el eleme
 ***
 #  Programas realizados en PyCharm Community Edition 2021.2.2
 
-class Profesor:
-    nombre= ""
-    materia= ""
-    estudiantes = 0
+    class Profesor:
+        nombre= ""
+        materia= ""
+        estudiantes = 0
 
     def _init_(self, nombre, materia, estudiantes):
         self.nombre = nombre
